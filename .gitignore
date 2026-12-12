@@ -1,0 +1,18 @@
+# Compiled binaries & build artifacts
+*.exe
+*.pdb
+*.dll
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temp & transcript outputs
+*.wav
+*.csv
+*.tmp
+*.partial.md
+*_完整逐字稿.md
+.DS_Store
+Thumbs.db
